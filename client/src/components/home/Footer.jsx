@@ -11,10 +11,10 @@ const Footer = () => {
             <a href="/" className="inline-block">
               <img src={logo} alt="Portfolio logo" className="h-8 w-auto" />
             </a>
-            <p className="max-w-xs text-xs leading-relaxed text-slate-500">
-              Build crisp, job-ready resumes and portfolios in minutes—designed
-              to help you stand out effortlessly.
-            </p>
+              <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+                Modern, <span className="font-medium text-blue-600">job-ready</span> resumes
+                crafted in minutes—zero formatting headaches.
+              </p>
             <div className="flex items-center gap-3 pt-1">
               <a
                 href="https://www.linkedin.com/in/ashwin-khadka-96a7362b8"
