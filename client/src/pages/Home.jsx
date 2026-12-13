@@ -9,7 +9,7 @@ import Testimonial from "../components/home/Testimonial";
 const Home = () => {
   return (
     <div>
-      <Banner />
+      /* Banner Section */
       <Hero />
       <Features />
       <Testimonial />
