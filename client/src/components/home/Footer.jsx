@@ -1,147 +1,153 @@
 import logo from "../../assets/logo.png";
+
 const Footer = () => {
   return (
-    <>
-      <style>{`
-                @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-            
-                * {
-                    font-family: 'Poppins', sans-serif;
-                }
-            `}</style>
+    <footer className="mt-24 border-t border-slate-200/80 bg-linear-to-b from-slate-50/70 to-blue-50/40 text-sm text-slate-600">
+      <div className="mx-auto max-w-7xl px-6 py-12 md:px-12 lg:px-16">
+        {/* Top Row: Brand + Navigation */}
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
+          {/* Brand Column */}
+          <div className="space-y-3 md:col-span-5">
+            <a href="/" className="inline-block">
+              <img src={logo} alt="Portfolio logo" className="h-8 w-auto" />
+            </a>
+            <p className="max-w-xs text-xs leading-relaxed text-slate-500">
+              Build crisp, job-ready resumes and portfolios in minutes—designed
+              to help you stand out effortlessly.
+            </p>
+            <div className="flex items-center gap-3 pt-1">
+              <a
+                href="https://www.linkedin.com/in/ashwin-khadka-96a7362b8"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+                className="rounded-lg border border-slate-200 bg-white p-2 text-slate-500 transition hover:border-blue-200 hover:text-blue-600"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="size-4"
+                >
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a
+                href="https://www.youtube.com/@Ashwin_21"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="YouTube"
+                className="rounded-lg border border-slate-200 bg-white p-2 text-slate-500 transition hover:border-red-200 hover:text-red-600"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="size-4"
+                >
+                  <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                  <path d="m10 15 5-3-5-3z" />
+                </svg>
+              </a>
+            </div>
+          </div>
 
-      <footer className="flex flex-wrap justify-center lg:justify-between overflow-hidden gap-10 md:gap-20 py-16 px-6 md:px-16 lg:px-24 xl:px-32 text-[13px] text-gray-500 bg-linear-to-r from-white via-green-200/60 to-white mt-40">
-        <div className="flex flex-wrap items-start gap-10 md:gap-15 xl:gap-35">
-          <a href="#">
-            <img src={logo} alt="logo" className="w-37.5 h-auto" />
-          </a>
-          <div>
-            <p className="text-slate-800 font-semibold">Product</p>
-            <ul className="mt-2 space-y-2">
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Home
-                </a>
-              </li>
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Support
-                </a>
-              </li>
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Affiliate
-                </a>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <p className="text-slate-800 font-semibold">Resources</p>
-            <ul className="mt-2 space-y-2">
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Company
-                </a>
-              </li>
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Blogs
-                </a>
-              </li>
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Community
-                </a>
-              </li>
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Careers
-                  <span className="text-xs text-white bg-blue-600 rounded-md ml-2 px-2 py-1">
-                    We’re hiring!
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  About
-                </a>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <p className="text-slate-800 font-semibold">Legal</p>
-            <ul className="mt-2 space-y-2">
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Privacy
-                </a>
-              </li>
-              <li>
-                <a href="/" className="hover:text-blue-600 transition">
-                  Terms
-                </a>
-              </li>
-            </ul>
+          {/* Link Columns */}
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:col-span-7">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-slate-900">
+                Product
+              </p>
+              <ul className="mt-3 space-y-2 text-xs">
+                <li>
+                  <a href="/" className="transition hover:text-blue-600">
+                    Home
+                  </a>
+                </li>
+                <li>
+                  <a href="/" className="transition hover:text-blue-600">
+                    Templates
+                  </a>
+                </li>
+                <li>
+                  <a href="/" className="transition hover:text-blue-600">
+                    Support
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-slate-900">
+                Resources
+              </p>
+              <ul className="mt-3 space-y-2 text-xs">
+                <li>
+                  <a href="/" className="transition hover:text-blue-600">
+                    About
+                  </a>
+                </li>
+                <li>
+                  <a href="/" className="transition hover:text-blue-600">
+                    Blogs
+                  </a>
+                </li>
+                <li>
+                  <a href="/" className="transition hover:text-blue-600">
+                    Community
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/"
+                    className="inline-flex items-center gap-1.5 transition hover:text-blue-600"
+                  >
+                    Careers
+                    <span className="rounded-full bg-blue-600 px-2 py-0.5 text-[10px] font-medium text-white">
+                      Hiring
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-slate-900">
+                Legal
+              </p>
+              <ul className="mt-3 space-y-2 text-xs">
+                <li>
+                  <a href="/" className="transition hover:text-blue-600">
+                    Privacy
+                  </a>
+                </li>
+                <li>
+                  <a href="/" className="transition hover:text-blue-600">
+                    Terms
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
-        <div className="flex flex-col max-md:items-center max-md:text-center gap-2 items-end">
-          <p className="max-w-60">
-            Making every customer feel valued—no matter the size of your
-            audience.
-          </p>
-          <div className="flex items-center gap-4 mt-3">
-            <a
-              href="https://www.linkedin.com/in/ashwin-khadka-96a7362b8"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="lucide lucide-linkedin size-5 hover:text-blue-500"
-                aria-hidden="true"
-              >
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                <rect width="4" height="12" x="2" y="9"></rect>
-                <circle cx="4" cy="4" r="2"></circle>
-              </svg>
-            </a>
-            <a
-              href="https://www.youtube.com/@Ashwin_21"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="lucide lucide-youtube size-6 hover:text-blue-500"
-                aria-hidden="true"
-              >
-                <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path>
-                <path d="m10 15 5-3-5-3z"></path>
-              </svg>
-            </a>
-          </div>
-          <p className="mt-3 text-center">
-            © {new Date().getFullYear()} Resume Builder -{" "}
-          </p>
+
+        {/* Bottom Copyright Bar */}
+        <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-slate-200/70 pt-6 text-xs text-slate-400 sm:flex-row">
+          <p>© {new Date().getFullYear()} Resume Builder. All rights reserved.</p>
+          <p>Crafted by Ashwin Khadka</p>
         </div>
-      </footer>
-    </>
+      </div>
+    </footer>
   );
 };
 
